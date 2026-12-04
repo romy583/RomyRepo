@@ -1,0 +1,21 @@
+{
+  "apps": [
+    {
+      "id": "com.github.depius.uxair",
+      "title": "UxAir",
+      "version": "1.0.0",
+      "appDescription": "AirPlay receiver for webOS",
+      "manifest": {
+        "id": "com.github.depius.uxair",
+        "version": "1.0.0",
+        "type": "native",
+        "title": "UxAir",
+        "appDescription": "AirPlay receiver for webOS",
+        "ipkUrl": "https://github.com/<YOUR_GITHUB_USER>/<YOUR_REPO>/releases/download/v1.0.0/airplay.ipk",
+        "ipkHash": {
+          "sha256": "61980e5f39456261e7bfaa7e593ab415d3fade97399661f5661352c123a806dd"
+        }
+      }
+    }
+  ]
+}
