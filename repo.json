@@ -1,20 +1,37 @@
 {
-  "apps": [
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
     {
-      "id": "com.github.depius.uxair",
-      "title": "UxAir NDL",
-      "version": "1.0.0",
-      "appDescription": "AirPlay receiver for webOS",
+      "id": "org.romy.webfile",
+      "title": "WebFile",
+      "iconUri": "https://raw.githubusercontent.com/romy583/WebFile/main/icon.png",
+      "manifestUrl": "https://github.com/romy583/WebFile/releases/download/v1.0.0/org.romy.webfile.manifest.json",
       "manifest": {
-        "id": "com.github.depius.uxair",
+        "id": "org.romy.webfile",
         "version": "1.0.0",
-        "type": "native",
-        "title": "UxAir NDL",
-        "appDescription": "AirPlay receiver for webOS",
-        "ipkUrl": "https://github.com/romy583/RomyRepo/releases/download/airplay/airplay.ipk",
+        "type": "web",
+        "title": "WebFile",
+        "appDescription": "File manager for rooted webOS TV with pinned folders, SMB shares, web upload, IPK preview, and text editing",
+        "iconUri": "https://raw.githubusercontent.com/romy583/WebFile/main/icon.png",
+        "sourceUrl": "https://github.com/romy583/WebFile",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/romy583/WebFile/releases/download/v1.0.0/webfile.ipk",
         "ipkHash": {
-          "sha256": "61980e5f39456261e7bfaa7e593ab415d3fade97399661f5661352c123a806dd"
-        }
+          "sha256": "320ad4f06258ad63a9db506660f87cfb4efe02fe246f68705384d3af0af7ad04"
+        },
+        "ipkSize": 85546
+      },
+      "shortDescription": "Rooted webOS TV file manager with pinned folders, SMB shares, browser upload, IPK preview, and text editor",
+      "fullDescriptionUrl": "https://github.com/romy583/WebFile#readme",
+      "release": {
+        "tag": "v1.0.0",
+        "published": "2026-12-07T13:36:00Z",
+        "url": "https://github.com/romy583/WebFile/releases/tag/v1.0.0"
       }
     }
   ]
