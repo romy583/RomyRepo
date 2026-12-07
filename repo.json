@@ -9,7 +9,7 @@
     {
       "id": "org.romy.webfile",
       "title": "WebFile",
-      "iconUri": "https://raw.githubusercontent.com/romy583/WebFile/main/icon.png",
+      "iconUri": "https://raw.githubusercontent.com/romy583/WebFile/main/icon.svg",
       "manifestUrl": "https://github.com/romy583/WebFile/releases/download/v1.0.0/org.romy.webfile.manifest.json",
       "manifest": {
         "id": "org.romy.webfile",
